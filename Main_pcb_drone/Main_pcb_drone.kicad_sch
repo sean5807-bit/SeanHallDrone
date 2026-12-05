@@ -1,0 +1,66 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "2fb0bd39-a309-4abd-82d7-e46b644869e6")
+	(paper "A4")
+	(title_block
+		(title "Main PCB Drone")
+		(date "2026-12-04")
+		(rev "1.0")
+		(company "Sean Hall")
+	)
+	(lib_symbols)
+	(sheet
+		(at 26.67 29.21)
+		(size 38.1 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8c349578-bd91-4874-8c18-a1e8772a4622")
+		(property "Sheetname" "MCU"
+			(at 26.67 28.4984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 26.67 70.4346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Main_pcb_drone"
+				(path "/2fb0bd39-a309-4abd-82d7-e46b644869e6"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

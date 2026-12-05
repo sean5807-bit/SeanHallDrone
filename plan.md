@@ -2,7 +2,7 @@
 
 ## Parts I need for the pcb
 - STM32F405   (main chip)
-    - STM32F405RGT7
+    - 497-17433-ND
 - BMI270  (IMU)
     - 828-1091-1-ND
 -
